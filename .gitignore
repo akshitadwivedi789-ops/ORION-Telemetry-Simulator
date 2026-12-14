@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.db
+orion_data.csv
+.venv/
+venv/
+.vscode/
+.env
